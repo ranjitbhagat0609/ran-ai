@@ -2,7 +2,6 @@ const express = require("express");
 const cors = require("cors");
 const path = require("path");
 const multer = require("multer");
-app.use('/api/public', require('./public-apis'));
 const axios = require("axios");
 const FormData = require("form-data");
 const session = require("express-session"); // for conversation memory
@@ -11,6 +10,7 @@ const { tavily } = require("@tavily/core");
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use('/api/public', require('./public-apis'));
 // ðŸ”¥ RanAI Smart Data
 const data = [
 { q: ["good morning", "gm", "gud mrng"], a: "Good morning ðŸ˜Š" },
