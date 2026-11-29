@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const path = require("path");
 const multer = require("multer");
+app.use('/api/public', require('./public-apis'));
 const axios = require("axios");
 const FormData = require("form-data");
 const session = require("express-session"); // for conversation memory
